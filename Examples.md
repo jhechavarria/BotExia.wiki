@@ -1,0 +1,1 @@
+Vous trouverez ci-dessous des exemples d'utilisation illustrant les differentes fonctionnalites offertes par BotExia.
