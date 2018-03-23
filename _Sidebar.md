@@ -1,4 +1,4 @@
 * BotExia
 * Modules
 * Commandes Standard
-* Examples
+* Exemples
