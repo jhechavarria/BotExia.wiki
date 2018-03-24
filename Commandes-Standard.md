@@ -10,6 +10,8 @@ Chuck Norris s'incruste meme dans Discord! La commande `*chuck` genere des Chuck
 
 radio est une commande implementant un petit bot radio de base. Vous pourrez gerer vos stations et frequences preferees et streamer du boon son!
 
+Testez-la, il ne faut pas contrarier Chuck Norris.
+
 Pour utiliser la commande radio vous devez disposer d'un channel vocal et vous y trouver au moment ou vous invoquez la commande.
 
 #### Commandes
