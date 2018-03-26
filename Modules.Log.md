@@ -84,4 +84,6 @@ Type | Valeur | Description
 
 ## Format des messages
 
-Le formatage des messages se fait tres facilement grace au module NPm [Colors](https://www.npmjs.com/package/colors). La doc est claire et les procedes tout aussi simples et intuitifs. Vous pourrez creer vos propres messages de log avec une mise en forme bien specifique.
+Le formatage des messages se fait tres facilement grace au module NPM [Colors](https://www.npmjs.com/package/colors). La doc est claire et les procedes tout aussi simples et intuitifs. Vous pourrez creer vos propres messages de log avec une mise en forme bien specifique.
+
+N'hesitez pas a jeter un oeil au code source du module **Log** pour voir l'implementation des methodes preformatees et vous faire une idee en voyant des cas pratiques d'utilisation.
