@@ -81,3 +81,7 @@ Type | Valeur | Description
 @param | [str] format | Texte du message mis en forme
 @param | [str] type | Type de log de sortie (log/error)
 @return | [void] | 
+
+## Format des messages
+
+Le formatage des messages se fait tres facilement grace au module NPm [Colors](https://www.npmjs.com/package/colors). La doc est claire et les procedes tout aussi simples et intuitifs. Vous pourrez creer vos propres messages de log avec une mise en forme bien specifique.
