@@ -1,3 +1,5 @@
+**[BotExia](Home) > [Modules](Modules) > Log**
+
 Ecrire des messages de log stylises. Log est un module statique, il possede quelques methodes de preformatage de messages de log donnant un peu de couleur a ces derniers.
 
 ## Methodes
