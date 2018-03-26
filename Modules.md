@@ -17,9 +17,9 @@ Nous avons integre certaines modules de la plateforme NPM pour beneficier de mod
 
 Modules implementes pour faciliter certains procedes liant NodeJS et Discord.js
 
-* Command
-* File
-* Lng
-* Load
-* Log
-* Msg
+* [Command](Modules-Command)
+* [File](Modules-File)
+* [Lng](Mpdules-Lng)
+* [Load](Modules-Load)
+* [Log](Modules-Log)
+* [Msg](Modules-Msg)
