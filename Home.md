@@ -4,9 +4,10 @@ BotExia est une application basee surle module Discord.js permettant de gerer un
 
 ## Menu
 
-* BotE
-* Modules
-* Commandes Standard
+* [BotExia](Home)
+* [Modules](Modules)
+* [Commandes Standard](Commandes-Standard)
+* [Exemples](Exemples)
 
 ## Fonctionnalites
 
