@@ -2,7 +2,7 @@ Ecrire des messages de log stylises. Log est un module statique, il possede quel
 
 ## Methodes
 
-#### Log.info
+### Log.info
 
 Envoie un message log avec le style INFO. Il est prefixe du code couleur bleu.
 
@@ -18,7 +18,8 @@ Type | Valeur | Description
 
 ***
 
-#### Log.success
+### Log.success
+
 Envoie un message log avec le style SUCCESS. Il est prefixe du code couleur vert.
 
 #### Synopsis
@@ -33,7 +34,7 @@ Type | Valeur | Description
 
 ***
 
-#### Log.warning
+### Log.warning
 
 Envoie un message log avec le style WARNING. Il est prefixe du code couleur orange.
 
@@ -49,7 +50,7 @@ Type | Valeur | Description
 
 ***
 
-#### Log.error
+### Log.error
 
 Envoie un message log avec le style ERROR. Il est prefixe du code couleur rouge.
 
@@ -61,4 +62,20 @@ Type | Valeur | Description
 ------------ | ------------- | -------------
 @param | [str] msg | Texte principal du message
 @param | [str] append | Texte secondaire du message
+@return | [void] | 
+
+***
+
+### Log.format
+
+Envoie un message avec un format defini manuellement. Vous pouvez definir
+
+#### Synopsis
+
+`Log.format(format, type = "log");`
+
+Type | Valeur | Description
+------------ | ------------- | -------------
+@param | [str] format | Texte du message mis en forme
+@param | [str] type | Type de log de sortie (log/error)
 @return | [void] | 
