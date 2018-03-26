@@ -1,0 +1,64 @@
+Ecrire des messages de log stylises. Log est un module statique, il possede quelques methodes de preformatage de messages de log donnant un peu de couleur a ces derniers.
+
+## Methodes
+
+#### Log.info
+
+Envoie un message log avec le style INFO. Il est prefixe du code couleur bleu.
+
+#### Synopsis
+
+`Log.info(msg, append = "");`
+
+Type | Valeur | Description
+------------ | ------------- | -------------
+@param | [str] msg | Texte principal du message
+@param | [str] append | Texte secondaire du message
+@return | [void] | 
+
+***
+
+#### Log.success
+Envoie un message log avec le style SUCCESS. Il est prefixe du code couleur vert.
+
+#### Synopsis
+
+`Log.success(msg, append = "");`
+
+Type | Valeur | Description
+------------ | ------------- | -------------
+@param | [str] msg | Texte principal du message
+@param | [str] append | Texte secondaire du message
+@return | [void] | 
+
+***
+
+#### Log.warning
+
+Envoie un message log avec le style WARNING. Il est prefixe du code couleur orange.
+
+#### Synopsis
+
+`Log.warning(msg, append = "");`
+
+Type | Valeur | Description
+------------ | ------------- | -------------
+@param | [str] msg | Texte principal du message
+@param | [str] append | Texte secondaire du message
+@return | [void] | 
+
+***
+
+#### Log.error
+
+Envoie un message log avec le style ERROR. Il est prefixe du code couleur rouge.
+
+#### Synopsis
+
+`Log.error(msg, append = "");`
+
+Type | Valeur | Description
+------------ | ------------- | -------------
+@param | [str] msg | Texte principal du message
+@param | [str] append | Texte secondaire du message
+@return | [void] | 
