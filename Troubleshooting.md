@@ -1,3 +1,5 @@
+**[BotExia](Home) > Troubleshooting**
+
 # Outdated NodeJS version (Linux users)
 
 Discord.JS requires at least to use NodeJS under its version 8.0 or latest. Under linux, specially for debian users, the Aptitude package manager only offers an outdated version of NodeJS. There is still a simple solution for updating node to its latest version using NPM:
